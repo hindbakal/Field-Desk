@@ -1,0 +1,18 @@
+[project]
+name = "field-desk"
+version = "1.0.0"
+description = "Field reporting for newsrooms: file stories from the scene, upload photos and video, and send them to the editor for review."
+requires-python = ">=3.12"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S101", "B008"]
